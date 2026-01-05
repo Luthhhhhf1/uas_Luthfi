@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient( 90deg, #d61414, #a7de1e, #0f4498, #920872);
+    background-color: #f4f6f9;
+    background-size: 200%;
+    -webkit-background-clip: text;
+    text-align: center;
+    animation: move 2s infinite linear;
+}
+
+@keyframes move {
+    0% {
+        background-position: 0%;
+    }
+    100% {
+        background-position: 100%;
+    }
+}
+
+
+/* Header */
+
+header {
+    color: white;
+    text-align: center;
+    height: 100px;
+    padding: 10px;
+}
+
+
+/* Layout */
+
+.container {
+    display: flex;
+    height: calc(100vh - 100px);
+}
+
+
+/* Menu */
+
+nav {
+    width: 220px;
+    background-color: #1f2937;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    color: white;
+    padding: 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #374151;
+}
+
+nav ul li:hover,
+nav ul li.active {
+    background-color: #2563eb;
+}
+
+
+/* Konten */
+
+main {
+    flex: 1;
+    padding: 25px;
+    background-image: url(bg.jpg);
+    color: white;
+}
+
+.content {
+    display: none;
+}
+
+.content.active {
+    display: block;
+}
+
+h2 {
+    color: #1e3a8a;
+}
+
+
+/* Table Profil */
+
+table td {
+    padding: 5px 10px;
+}
+
+
+/* Form */
+
+form {
+    max-width: 400px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: center;
+}
+
+button:hover {
+    background-color: #1e40af;
+}

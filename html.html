@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>LUTHWEB | Portofolio</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>MENYALA</h1>
+    </header>
+
+    <div class="container">
+        <nav>
+            <ul>
+                <li onclick="showContent('home')" class="active">Home</li>
+                <li onclick="showContent('profil')">Profil</li>
+                <li onclick="showContent('karya')">Karya</li>
+                <li onclick="showContent('media')">Media</li>
+                <li onclick="showContent('informasi')">Informasi</li>
+                <li onclick="showContent('kontak')">Kontak</li>
+            </ul>
+        </nav>
+
+        <main>
+            <section id="home" class="content active">
+                <h1>Selamat Datang</h1>
+                <p><b>INI ADALAH WEBSITE TUGAS UAS MENGGUNAKAN HTML, CSS, dan JavaScript.</b></p>
+            </section>
+
+            <section id="profil" class="content">
+                <h1>Profil</h1>
+                <table>
+                    <tr>
+                        <td>Nama :</td>
+                        <td>MUHAMMAD LUTHFI CHANDRA</td>
+                    </tr>
+                    <tr>
+                        <td>NIM :</td>
+                        <td>251011700666</td>
+                    </tr>
+                    <tr>
+                        <td>Kelas :</td>
+                        <td>01SIFP011</td>
+                    </tr>
+                    <tr>
+                        <td>Keahlian :</td>
+                        <td>HTML, CSS, JavaScript</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="karya" class="content">
+                <h1>Karya & Project</h1>
+                <ul>
+                    <image src="logo unpam.png" width="400px"></image>
+                    <li>saya telah membuat website sederhana</li>
+                    <li>Website Company Profile</li>
+                    <li>Website UMKM</li>
+                </ul>
+            </section>
+
+            <section id="media" class="content">
+                <h1>Media</h1>
+
+                <p><b>Foto</b></p>
+                <image src="logo unpam.png" width="100px"></image>
+
+                <p><b>Video</b></p>
+                <video src="videoyaru.mp4" controls width="100px"></video>
+                <br>
+
+                <p><b>Audio</b></p>
+                <audio controls></audio><br>
+            </section>
+
+            <section id="informasi" class="content">
+                <h1>Informasi</h1>
+
+                <p>saya muhammad luthfi chandra lulusan smk jurusan teknik jaringan dan komputer</p>
+                <p><b>Layanan:</b> Pembuatan Website</p>
+                <p><b>Pengalaman:</b> 2 Tahun</p>
+                <p><b>Klien:</b> sejuta++++</p>
+            </section>
+
+            <section id="kontak" class="content">
+                <h1>Kontak</h1>
+                <center>
+                    <form>
+                        <input type="text" placeholder="Nama" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Pesan"></textarea>
+                        <button type="submit">Kirim Pesan</button>
+                    </form>
+                </center>
+            </section>
+        </main>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+
+</html>
